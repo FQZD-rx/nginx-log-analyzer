@@ -1,0 +1,8 @@
+metric,value
+total_lines,1000000
+valid_lines,1000000
+bad_lines,0
+pv,1000000
+uv,10000
+total_bytes,22961992788
+avg_bytes,22961
